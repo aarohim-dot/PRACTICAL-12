@@ -1,0 +1,97 @@
+<html>
+<head>
+  <title>Practical No. 12</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background:#0d1b2a; color:#e0e1dd; }
+    h2, h3 { color:#e0e1dd; }
+    .card { background:#1b263b; color:#e0e1dd; }
+    footer { background:#000; color:#fff; }
+    .carousel img { height:400px; object-fit:cover; }
+    .card img { height:200px; object-fit:cover; }    
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#"> Galaxy Explorer</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Planets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Stars</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Galaxies</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div id="spaceCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200" class="d-block w-100" alt="Galaxy">
+        <div class="carousel-caption">
+          <h5> Explore the Universe</h5>
+          <p>Galaxies stretching billions of light years away.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1200" class="d-block w-100" alt="Planet">
+        <div class="carousel-caption">
+          <h5> Planets & Stars</h5>
+          <p>Discover worlds beyond our solar system.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1476610182048-b716b8518aae?w=1200" class="d-block w-100" alt="Nebula">
+        <div class="carousel-caption">
+          <h5> Nebulas</h5>
+          <p>Cosmic clouds of dust and gas creating stars.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#spaceCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#spaceCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+  <div class="container my-5">
+    <div class="row text-center">
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="http://i.dailymail.co.uk/i/pix/2014/11/20/23542D1900000578-2842404-James_Tyrwhitt_Drake_from_the_University_of_Victoria_in_Canada_h-26_1416488803007.jpg" class="card-img-top" alt="Earth">
+          <div class="card-body">
+            <h5 class="card-title">Planet Earth</h5>
+            <p class="card-text">Our home in the vast cosmos.</p>
+            <button class="btn btn-outline-light">Explore</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="https://wallpaperaccess.com/full/17515.jpg" class="card-img-top" alt="Star">
+          <div class="card-body">
+            <h5 class="card-title">Stars</h5>
+            <p class="card-text">Burning giants lighting up galaxies.</p>
+            <button class="btn btn-outline-info">Discover</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" class="card-img-top" alt="Milky Way">
+          <div class="card-body">
+            <h5 class="card-title">Milky Way</h5>
+            <p class="card-text">Our galaxy among billions.</p>
+            <button class="btn btn-outline-warning">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="text-center p-3">
+     Journey through Space 
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
